@@ -62,7 +62,7 @@ Follow these steps to run DermaAI locally on your machine.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Lucix69/DermaAI.git
+git clone [https://github.com/DharshanKumar1010/DermaAI.git]
 cd DermaAI
 ```
 
